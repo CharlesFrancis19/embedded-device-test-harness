@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+c/test_crc8
